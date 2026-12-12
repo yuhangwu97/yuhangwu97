@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 206" width="1000" height="206">
+<title>Yuhang Wu · AI Systems Engineer</title>
+<defs><linearGradient id="bg"><stop stop-color="#09141d"/><stop offset="1" stop-color="#103138"/></linearGradient>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#54d3bf" opacity=".25"/></pattern></defs>
+<rect width="1000" height="206" rx="14" fill="url(#bg)"/>
+<path fill="url(#grid)" d="M460 0H985V206H460Z"/>
+<g font-family="Arial, sans-serif"><text x="44" y="49" font-family="monospace" font-size="16" letter-spacing="4" fill="#68ead1">NANJING / CN</text>
+<text x="40" y="116" font-size="62" font-weight="700" letter-spacing="-2" fill="#f4fbfa">Yuhang Wu</text>
+<text x="44" y="163" font-size="26" fill="#b0c9ce">AI Systems Engineer</text></g>
+<g fill="none" stroke="#62e6cf"><path opacity="0.86" d="M480 210 C525 55 716 194 768 69 S946 15 1010 32"/>
+<path opacity="0.84" d="M484 210 C530 57 714 197 771 71 S950 17 1010 36"/>
+<path opacity="0.82" d="M488 210 C535 59 712 200 774 73 S954 19 1010 40"/>
+<path opacity="0.80" d="M492 210 C540 61 710 203 777 75 S958 21 1010 44"/>
+<path opacity="0.78" d="M496 210 C545 63 708 206 780 77 S962 23 1010 48"/>
+<path opacity="0.77" d="M500 210 C550 65 706 209 783 79 S966 25 1010 52"/>
+<path opacity="0.75" d="M504 210 C555 67 704 212 786 81 S970 27 1010 56"/>
+<path opacity="0.73" d="M508 210 C560 69 702 215 789 83 S974 29 1010 60"/>
+<path opacity="0.71" d="M512 210 C565 71 700 218 792 85 S978 31 1010 64"/>
+<path opacity="0.69" d="M516 210 C570 73 698 221 795 87 S982 33 1010 68"/>
+<path opacity="0.67" d="M520 210 C575 75 696 224 798 89 S986 35 1010 72"/>
+<path opacity="0.65" d="M524 210 C580 77 694 227 801 91 S990 37 1010 76"/>
+<path opacity="0.63" d="M528 210 C585 79 692 230 804 93 S994 39 1010 80"/>
+<path opacity="0.61" d="M532 210 C590 81 690 233 807 95 S998 41 1010 84"/>
+<path opacity="0.59" d="M536 210 C595 83 688 236 810 97 S1002 43 1010 88"/>
+<path opacity="0.57" d="M540 210 C600 85 686 239 813 99 S1006 45 1010 92"/>
+<path opacity="0.56" d="M544 210 C605 87 684 242 816 101 S1010 47 1010 96"/>
+<path opacity="0.54" d="M548 210 C610 89 682 245 819 103 S1014 49 1010 100"/>
+<path opacity="0.52" d="M552 210 C615 91 680 248 822 105 S1018 51 1010 104"/>
+<path opacity="0.50" d="M556 210 C620 93 678 251 825 107 S1022 53 1010 108"/>
+<path opacity="0.48" d="M560 210 C625 95 676 254 828 109 S1026 55 1010 112"/>
+<path opacity="0.46" d="M564 210 C630 97 674 257 831 111 S1030 57 1010 116"/>
+<path opacity="0.44" d="M568 210 C635 99 672 260 834 113 S1034 59 1010 120"/>
+<path opacity="0.42" d="M572 210 C640 101 670 263 837 115 S1038 61 1010 124"/>
+<path opacity="0.40" d="M576 210 C645 103 668 266 840 117 S1042 63 1010 128"/>
+<path opacity="0.39" d="M580 210 C650 105 666 269 843 119 S1046 65 1010 132"/>
+<path opacity="0.37" d="M584 210 C655 107 664 272 846 121 S1050 67 1010 136"/>
+<path opacity="0.35" d="M588 210 C660 109 662 275 849 123 S1054 69 1010 140"/>
+<path opacity="0.33" d="M592 210 C665 111 660 278 852 125 S1058 71 1010 144"/>
+<path opacity="0.31" d="M596 210 C670 113 658 281 855 127 S1062 73 1010 148"/>
+<path opacity="0.29" d="M600 210 C675 115 656 284 858 129 S1066 75 1010 152"/>
+<path opacity="0.27" d="M604 210 C680 117 654 287 861 131 S1070 77 1010 156"/>
+<path opacity="0.25" d="M608 210 C685 119 652 290 864 133 S1074 79 1010 160"/>
+<path opacity="0.23" d="M612 210 C690 121 650 293 867 135 S1078 81 1010 164"/>
+<path stroke="#edfffb" stroke-width="3" d="M708 55L878 188"/><circle cx="708" cy="55" r="6" fill="#0b1920"/><circle cx="878" cy="188" r="6" fill="#0b1920"/></g></svg>
