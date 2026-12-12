@@ -1,12 +1,12 @@
 <a href="https://yuhangwu97.github.io/"><img src="assets/jinling.svg" width="100%" alt="Yuhang Wu · 南京 · 全栈开发，打开个人网站"></a>
 
-你好，我是**吴宇航**。我在南京做 AI 检索和编程工具，也用 Three.js 搭了一座可以逛的南京。
+你好，我是**吴宇航**。我做 AI 检索和编程工具，也用 Three.js 搭了一座南京。来坐画舫、骑车过江，逛逛夜市。
 
 [个人网站 ↗](https://yuhangwu97.github.io/) · [工程笔记](https://github.com/yuhangwu97/yuhangwu97/tree/main/blog) · [仓库](https://github.com/yuhangwu97?tab=repositories) · [邮箱](mailto:1587237547@qq.com)
 
 ## 开源作品
 
-**[金陵漫游 ↗](https://yuhangwu97.github.io/open-nanjing-3d/)**　坐船、骑车、逛夜市。[江北路网](https://yuhangwu97.github.io/open-nanjing-3d/?mode=jiangbei) · [源码](https://github.com/yuhangwu97/open-nanjing-3d)
+**[金陵漫游 ↗](https://yuhangwu97.github.io/open-nanjing-3d/)**　[江北路网](https://yuhangwu97.github.io/open-nanjing-3d/?mode=jiangbei) · [项目源码](https://github.com/yuhangwu97/open-nanjing-3d)
 
 <a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=cruise"><img src="assets/qinhuai.jpg" width="32%" alt="乘画舫夜游秦淮河"></a> <a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=ride"><img src="assets/bridge.jpg" width="32%" alt="沿南京长江大桥骑到江北"></a> <a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=market"><img src="assets/market.jpg" width="32%" alt="去箍桶巷找一碗鸭血粉丝汤"></a>
 
