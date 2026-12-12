@@ -8,7 +8,7 @@
 
 [![打开金陵漫游，探索南京的 22 个地标](assets/nanjing.jpg)](https://yuhangwu97.github.io/open-nanjing-3d/)
 
-从长江大桥看列车过江，沿石阶登上中山陵，或切到夜景，看古鸡鸣寺亮灯。
+从河西双塔望向紫金山，沿石阶登上中山陵，或切到夜景看古鸡鸣寺亮灯。打开右侧「取景」，可以把喜欢的画面保存为 PNG。
 
 **[进入 3D 地图 ↗](https://yuhangwu97.github.io/open-nanjing-3d/)**　 ·　[项目源码](https://github.com/yuhangwu97/open-nanjing-3d)　 ·　[一起建地标](https://github.com/yuhangwu97/open-nanjing-3d/blob/main/CONTRIBUTING.md)
 
