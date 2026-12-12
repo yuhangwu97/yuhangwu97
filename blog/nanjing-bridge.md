@@ -33,4 +33,4 @@ export default {
 
 最后回到沙盘，从远处检查桥和江岸的相对位置，再靠近看引桥与道路有没有断开。一座桥单独看比例正确，放回城市里才看得出它能不能接上路。
 
-[上一篇，AI 编程的停止条件](./loop-checks.md) · [返回主页](https://github.com/yuhangwu97)
+[上一篇，AI 编程的停止条件](./loop-checks.md) · [下一篇，大桥骑行](./bridge-ride.md) · [返回主页](https://github.com/yuhangwu97)
