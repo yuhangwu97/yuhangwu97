@@ -6,9 +6,11 @@
 
 ## 开源作品
 
-**[金陵漫游 ↗](https://yuhangwu97.github.io/open-nanjing-3d/)**　[江北路网](https://yuhangwu97.github.io/open-nanjing-3d/?mode=jiangbei) · [项目源码](https://github.com/yuhangwu97/open-nanjing-3d)
+**[金陵漫游 ↗](https://yuhangwu97.github.io/open-nanjing-3d/)**　[江北](https://yuhangwu97.github.io/open-nanjing-3d/?mode=jiangbei) · [雨花台](https://yuhangwu97.github.io/open-nanjing-3d/?mode=yuhuatai) · [江宁](https://yuhangwu97.github.io/open-nanjing-3d/?mode=jiangning) · [项目源码](https://github.com/yuhangwu97/open-nanjing-3d)
 
-<a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=cruise"><img src="assets/qinhuai.jpg" width="32%" alt="乘画舫夜游秦淮河"></a> <a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=ride"><img src="assets/bridge.jpg" width="32%" alt="沿南京长江大桥骑到江北"></a> <a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=market"><img src="assets/market.jpg" width="32%" alt="去箍桶巷找一碗鸭血粉丝汤"></a>
+| [秦淮河夜游](https://yuhangwu97.github.io/open-nanjing-3d/?mode=cruise) | [长江大桥骑行](https://yuhangwu97.github.io/open-nanjing-3d/?mode=ride) | [箍桶巷小吃街](https://yuhangwu97.github.io/open-nanjing-3d/?mode=market) |
+| :---: | :---: | :---: |
+| <a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=cruise"><img src="assets/qinhuai.jpg" width="300" alt="乘画舫夜游秦淮河"></a> | <a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=ride"><img src="assets/bridge.jpg" width="300" alt="沿南京长江大桥骑到江北"></a> | <a href="https://yuhangwu97.github.io/open-nanjing-3d/?mode=market"><img src="assets/market.jpg" width="300" alt="去箍桶巷找一碗鸭血粉丝汤"></a> |
 
 **[MailGraphAgent](https://github.com/yuhangwu97/MailGraphAgent)**　从邮件和附件里查项目进展，顺着回答找回原文。[流程图](https://github.com/yuhangwu97/MailGraphAgent/blob/main/docs/query-flow.svg)
 
